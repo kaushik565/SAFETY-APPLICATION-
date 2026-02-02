@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">81613931431</string>
+    <string name="google_api_key" translatable="false">AIzaSyAvja0gbE4Lrp4mgxJnTczlYF4ejPbiQZU</string>
+    <string name="google_app_id" translatable="false">1:81613931431:android:c4f6d0924d6be11b28ec82</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAvja0gbE4Lrp4mgxJnTczlYF4ejPbiQZU</string>
+    <string name="google_storage_bucket" translatable="false">safetyreport-a5600.firebasestorage.app</string>
+    <string name="project_id" translatable="false">safetyreport-a5600</string>
+</resources>

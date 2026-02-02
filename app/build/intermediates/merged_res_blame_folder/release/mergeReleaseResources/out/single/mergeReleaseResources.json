@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.safetyreport.app-release-76:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.safetyreport.app-main-77:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.safetyreport.app-release-76:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.safetyreport.app-main-77:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.safetyreport.app-release-76:/xml_file_paths.xml.flat",
+        "source": "com.example.safetyreport.app-main-77:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.example.safetyreport.app-release-76:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.safetyreport.app-main-77:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.safetyreport.app-release-76:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.safetyreport.app-main-77:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.safetyreport.app-release-76:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.safetyreport.app-main-77:/mipmap-hdpi/ic_launcher.png"
+    }
+]

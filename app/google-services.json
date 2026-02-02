@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "81613931431",
+    "project_id": "safetyreport-a5600",
+    "storage_bucket": "safetyreport-a5600.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:81613931431:android:c4f6d0924d6be11b28ec82",
+        "android_client_info": {
+          "package_name": "com.example.safetyreport"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvja0gbE4Lrp4mgxJnTczlYF4ejPbiQZU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
